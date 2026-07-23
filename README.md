@@ -4,4 +4,4 @@ This project analyzes retail dress sales data and compares multiple classificati
 
 ## Report
 
-[View Full Report](dress-sales-report.pdf)
+[View Full Report](Dress-Sale-Prediction.pdf)
